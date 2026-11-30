@@ -23,6 +23,7 @@
 
 - [Walker OOP](18.5-walker)
 - [Fireworks OOP](19-fireworks)
+- [Ball OOP](20-balls)
 
 ## Projects
 - [Interactive Scene](scene)
