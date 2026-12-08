@@ -25,6 +25,7 @@
 - [Fireworks OOP](19-fireworks)
 - [Ball OOP](20-balls)
 - [Connected Nodes OOP](21-nodes)
+- [Inheritance OOP](22-inheritence)
 
 ## Projects
 - [Interactive Scene](scene)
